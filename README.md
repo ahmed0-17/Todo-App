@@ -6,13 +6,13 @@ A modern and responsive **Todo App** built with **React.js** and **Tailwind CSS*
 
 ## 🚀 Live Demo
 
-🔗 https://your-vercel-link.vercel.app
+🔗 https://todoapp-fawn-phi.vercel.app/
 
 ---
 
 ## 📂 GitHub Repository
 
-🔗 https://github.com/yourusername/todo-app
+🔗 https://github.com/ahmed0-17/Todo-App
 
 ---
 
@@ -60,7 +60,7 @@ A modern and responsive **Todo App** built with **React.js** and **Tailwind CSS*
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/todo-app.git
+git clone  git clone https://github.com/ahmed0-17/todo-app.git
 ```
 
 Go to the project folder
@@ -129,9 +129,7 @@ src
 
 **Ahmed Ali**
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourusername
-- Portfolio: https://yourportfolio.vercel.app
+
 
 ---
 
