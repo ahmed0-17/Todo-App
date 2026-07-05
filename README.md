@@ -60,7 +60,7 @@ A modern and responsive **Todo App** built with **React.js** and **Tailwind CSS*
 Clone the repository
 
 ```bash
-git clone  git clone https://github.com/ahmed0-17/todo-app.git
+ git clone https://github.com/ahmed0-17/todo-app.git
 ```
 
 Go to the project folder
