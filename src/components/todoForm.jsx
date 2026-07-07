@@ -1,6 +1,6 @@
 import React, { useContext } from "react";
 import { themeContext } from "../context/themeContext";
-
+import { FiPlusCircle } from "react-icons/fi";
 function TodoForm({ addTodo, setFilter, filter }) {
   const { theme } = useContext(themeContext);
 
@@ -49,7 +49,7 @@ function TodoForm({ addTodo, setFilter, filter }) {
         type="submit"
         className="w-full sm:w-auto rounded-lg bg-blue-600 px-8 py-3 font-bold text-white transition hover:bg-blue-700 active:scale-95 cursor-pointer"
       >
-        Add Todo
+        <FiPlusCircle className="inline-block " />
       </button>
 
       {/* Filter Buttons */}

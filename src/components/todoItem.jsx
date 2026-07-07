@@ -1,6 +1,6 @@
 import React, { useContext, useState } from "react";
 import { themeContext } from "../context/themeContext";
-
+import{FiPlus,FiEdit,FiTrash,FiCheck,FiSquare} from "react-icons/fi"
 function TodoItem({
   todo,
   completeTodo,
@@ -112,9 +112,9 @@ function TodoItem({
 
               <button
                 onClick={() => completeTodo(todo.id)}
-                className="bg-green-500 hover:bg-green-600 text-white px-3 py-2 rounded"
+                className={`${todo.completed?"bg-yellow-300 cursor-pointer hover:bg-yellow-400":"cursor-pointer bg-green-400 hover:bg-green-500"} text-white px-3 py-2 rounded`}
               >
-                {todo.completed ? "Undo" : "Complete"}
+                {todo.completed ? <FiSquare/> : <FiCheck/>}
               </button>
 
              <button
@@ -130,14 +130,14 @@ function TodoItem({
       : "bg-blue-500 hover:bg-blue-600 text-white cursor-pointer"
   }`}
 >
-  Edit
+  <FiEdit className="inline-block mr-1" />
 </button>
 
               <button
                 onClick={() => deleteTodo(todo.id)}
-                className="bg-red-500 hover:bg-red-600 text-white px-3 py-2 rounded"
+                className="bg-red-500 cursor-pointer hover:bg-red-600 text-white px-3 py-2 rounded"
               >
-                Delete
+              <FiTrash className="inline-block mr-1" />
               </button>
 
             </div>
